@@ -1,8 +1,10 @@
 # 📖 LeetCode Journey
 
-**🚀 Total Problems Solved: 332**
+**🚀 Total Problems Solved: 333**
 
-This repository tracks my LeetCode progress across multiple years.
+This repository documents my LeetCode progress across multiple years. Viewing this challenge primarily as a learning exercise,
+I occasionally used AI to assist with difficult problems. At the end of the year, I intend to re-attempt all AI-assisted
+problems independently to evaluate how much I have learnt.
 
 ### 🔍 Quick Navigation
 [**2026**](#-year-2026)
@@ -406,7 +408,7 @@ This repository tracks my LeetCode progress across multiple years.
 
 ### November
 <details>
-<summary><b>📂 View November 2026 Progress (28 Problems)</b></summary>
+<summary><b>📂 View November 2026 Progress (29 Problems)</b></summary>
 
 | ID | Problem Title | Description | Solution |
 | :--- | :--- | :--- | :--- |
@@ -438,6 +440,7 @@ This repository tracks my LeetCode progress across multiple years.
 | `3360` | **3360. Stone Removal Game** | Alice and Bob are playing a game where they take turns removing stones from a pile, with Alice going first. Alice sta... | [View Code](./2026/November/Day%20330%20-%20(3360).py) |
 | `3946` | **3946. Maximum Number of Items From Sale I** | You are given a 2D integer array items, where items[i] = [factori, pricei] represents the ith item. You are also give... | [View Code](./2026/November/Day%20331%20-%20(3946).py) |
 | `3947` | **3947. Maximum Number of Items From Sale II** | You are given a 2D integer array items, where items[i] = [factori, pricei] represents the ith item. You are also give... | [View Code](./2026/November/Day%20332%20-%20(3947).py) |
+| `2076` | **2076. Process Restricted Friend Requests** | You are given an integer n indicating the number of people in a network. Each person is labeled from 0 to n - 1. You ... | [View Code](./2026/November/Day%20333%20-%20(2076).py) |
 
 </details>
 
