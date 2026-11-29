@@ -1,11 +1,18 @@
 name: Generate redo files
 
 on:
-  workflow_dispatch:   # manual run only
+  workflow_dispatch:   # still runnable manually
     inputs:
       year:
         description: "Year folder to process (blank = current year)"
         required: false
+        default: ""
+  workflow_call:       # lets update_readme.yml call it
+    inputs:
+      year:
+        description: "Year folder to process (blank = current year)"
+        required: false
+        type: string
         default: ""
 
 permissions:
@@ -16,6 +23,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # latest branch tip, so the README commit from the previous job is included
 
       - uses: actions/setup-python@v5
         with:
