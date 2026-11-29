@@ -2,7 +2,7 @@
 
 **🚀 Total Problems Solved: 333**
 
-This repository tracks my LeetCode progress across multiple years.
+This repository documents my LeetCode progress across multiple years. Viewing this challenge primarily as a learning exercise, I occasionally used AI to assist with difficult problems. At the end of the year, I intend to re-attempt all AI-assisted problems independently to evaluate how much I have learnt.
 
 ### 🔍 Quick Navigation
 [**2026**](#-year-2026)
