@@ -102,7 +102,6 @@ def generate_readme():
     # 3. Assemble Header and Navigation
     header = "# 📖 LeetCode Journey\n\n"
     header += f"**🚀 Total Problems Solved: {total_solved}**\n\n"
-    header += "This repository tracks my LeetCode progress across multiple years.\n\n"
     header += "This repository documents my LeetCode progress across multiple years. Viewing this challenge primarily as a learning exercise,\n"
     header += "I occasionally used AI to assist with difficult problems. At the end of the year, I intend to re-attempt all AI-assisted\n"
     header += "problems independently to evaluate how much I have learnt.\n\n"
