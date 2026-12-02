@@ -1,6 +1,6 @@
 # 📖 LeetCode Journey
 
-**🚀 Total Problems Solved: 334**
+**🚀 Total Problems Solved: 335**
 
 This repository documents my LeetCode progress across multiple years. Viewing this challenge primarily as a learning exercise,
 I occasionally used AI to assist with difficult problems. At the end of the year, I intend to re-attempt all AI-assisted
@@ -442,6 +442,16 @@ problems independently to evaluate how much I have learnt.
 | `3947` | **3947. Maximum Number of Items From Sale II** | You are given a 2D integer array items, where items[i] = [factori, pricei] represents the ith item. You are also give... | [View Code](./2026/November/Day%20332%20-%20(3947).py) |
 | `2076` | **2076. Process Restricted Friend Requests** | You are given an integer n indicating the number of people in a network. Each person is labeled from 0 to n - 1. You ... | [View Code](./2026/November/Day%20333%20-%20(2076).py) |
 | `1357` | **1357. Apply Discount Every n Orders** | There is a supermarket that is frequented by many customers. The products sold at the supermarket are represented as ... | [View Code](./2026/November/Day%20334%20-%20(1357).py) |
+
+</details>
+
+### December
+<details>
+<summary><b>📂 View December 2026 Progress (1 Problems)</b></summary>
+
+| ID | Problem Title | Description | Solution |
+| :--- | :--- | :--- | :--- |
+| `1201` | **1201. Ugly Number III** | An ugly number is a positive integer that is divisible by a, b, or c. Given four integers n, a, b, and c, return the ... | [View Code](./2026/December/Day%20335%20-%20(1201).py) |
 
 </details>
 
