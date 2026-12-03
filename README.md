@@ -1,6 +1,6 @@
 # 📖 LeetCode Journey
 
-**🚀 Total Problems Solved: 335**
+**🚀 Total Problems Solved: 336**
 
 This repository documents my LeetCode progress across multiple years. Viewing this challenge primarily as a learning exercise,
 I occasionally used AI to assist with difficult problems. At the end of the year, I intend to re-attempt all AI-assisted
@@ -447,11 +447,12 @@ problems independently to evaluate how much I have learnt.
 
 ### December
 <details>
-<summary><b>📂 View December 2026 Progress (1 Problems)</b></summary>
+<summary><b>📂 View December 2026 Progress (2 Problems)</b></summary>
 
 | ID | Problem Title | Description | Solution |
 | :--- | :--- | :--- | :--- |
 | `1201` | **1201. Ugly Number III** | An ugly number is a positive integer that is divisible by a, b, or c. Given four integers n, a, b, and c, return the ... | [View Code](./2026/December/Day%20335%20-%20(1201).py) |
+| `1202` | **1202. Smallest String With Swaps** | You are given a string s, and an array of pairs of indices in the string pairs where pairs[i] = [a, b] indicates 2 in... | [View Code](./2026/December/Day%20336%20-%20(1202).py) |
 
 </details>
 
