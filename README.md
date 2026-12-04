@@ -1,6 +1,6 @@
 # 📖 LeetCode Journey
 
-**🚀 Total Problems Solved: 336**
+**🚀 Total Problems Solved: 337**
 
 This repository documents my LeetCode progress across multiple years. Viewing this challenge primarily as a learning exercise,
 I occasionally used AI to assist with difficult problems. At the end of the year, I intend to re-attempt all AI-assisted
@@ -447,12 +447,13 @@ problems independently to evaluate how much I have learnt.
 
 ### December
 <details>
-<summary><b>📂 View December 2026 Progress (2 Problems)</b></summary>
+<summary><b>📂 View December 2026 Progress (3 Problems)</b></summary>
 
 | ID | Problem Title | Description | Solution |
 | :--- | :--- | :--- | :--- |
 | `1201` | **1201. Ugly Number III** | An ugly number is a positive integer that is divisible by a, b, or c. Given four integers n, a, b, and c, return the ... | [View Code](./2026/December/Day%20335%20-%20(1201).py) |
 | `1202` | **1202. Smallest String With Swaps** | You are given a string s, and an array of pairs of indices in the string pairs where pairs[i] = [a, b] indicates 2 in... | [View Code](./2026/December/Day%20336%20-%20(1202).py) |
+| `1203` | **1203. Sort Items by Groups Respecting Dependencies** | There are n items each belonging to zero or one of m groups where group[i] is the group that the i-th item belongs to... | [View Code](./2026/December/Day%20337%20-%20(1203).py) |
 
 </details>
 
@@ -519,4 +520,5 @@ problems independently to evaluate how much I have learnt.
 | [2026/November/Day 329 - (3934).py](redo/2026/November/Day%20329%20-%20%283934%29_redo.py) | `3934` | 🟧 **TODO** |
 | [2026/November/Day 332 - (3947).py](redo/2026/November/Day%20332%20-%20%283947%29_redo.py) | `3947` | 🟧 **TODO** |
 | [2026/November/Day 333 - (2076).py](redo/2026/November/Day%20333%20-%20%282076%29_redo.py) | `2076` | 🟧 **TODO** |
+| [2026/December/Day 337 - (1203).py](redo/2026/December/Day%20337%20-%20%281203%29_redo.py) | `1203` | 🟧 **TODO** |
 <!-- REDO-LINKS-END -->
