@@ -1,6 +1,6 @@
 # 📖 LeetCode Journey
 
-**🚀 Total Problems Solved: 337**
+**🚀 Total Problems Solved: 338**
 
 This repository documents my LeetCode progress across multiple years. Viewing this challenge primarily as a learning exercise,
 I occasionally used AI to assist with difficult problems. At the end of the year, I intend to re-attempt all AI-assisted
@@ -447,13 +447,14 @@ problems independently to evaluate how much I have learnt.
 
 ### December
 <details>
-<summary><b>📂 View December 2026 Progress (3 Problems)</b></summary>
+<summary><b>📂 View December 2026 Progress (4 Problems)</b></summary>
 
 | ID | Problem Title | Description | Solution |
 | :--- | :--- | :--- | :--- |
 | `1201` | **1201. Ugly Number III** | An ugly number is a positive integer that is divisible by a, b, or c. Given four integers n, a, b, and c, return the ... | [View Code](./2026/December/Day%20335%20-%20(1201).py) |
 | `1202` | **1202. Smallest String With Swaps** | You are given a string s, and an array of pairs of indices in the string pairs where pairs[i] = [a, b] indicates 2 in... | [View Code](./2026/December/Day%20336%20-%20(1202).py) |
 | `1203` | **1203. Sort Items by Groups Respecting Dependencies** | There are n items each belonging to zero or one of m groups where group[i] is the group that the i-th item belongs to... | [View Code](./2026/December/Day%20337%20-%20(1203).py) |
+| `3884` | **3884. First Matching Character From Both Ends** | You are given a string s of length n consisting of lowercase English letters. Return the smallest index i such that s... | [View Code](./2026/December/Day%20338%20-%20(3884).py) |
 
 </details>
 
