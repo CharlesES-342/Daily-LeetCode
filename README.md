@@ -1,6 +1,6 @@
 # 📖 LeetCode Journey
 
-**🚀 Total Problems Solved: 339**
+**🚀 Total Problems Solved: 340**
 
 This repository documents my LeetCode progress across multiple years. Viewing this challenge primarily as a learning exercise,
 I occasionally used AI to assist with difficult problems. At the end of the year, I intend to re-attempt all AI-assisted
@@ -447,7 +447,7 @@ problems independently to evaluate how much I have learnt.
 
 ### December
 <details>
-<summary><b>📂 View December 2026 Progress (5 Problems)</b></summary>
+<summary><b>📂 View December 2026 Progress (6 Problems)</b></summary>
 
 | ID | Problem Title | Description | Solution |
 | :--- | :--- | :--- | :--- |
@@ -455,7 +455,8 @@ problems independently to evaluate how much I have learnt.
 | `1202` | **1202. Smallest String With Swaps** | You are given a string s, and an array of pairs of indices in the string pairs where pairs[i] = [a, b] indicates 2 in... | [View Code](./2026/December/Day%20336%20-%20(1202).py) |
 | `1203` | **1203. Sort Items by Groups Respecting Dependencies** | There are n items each belonging to zero or one of m groups where group[i] is the group that the i-th item belongs to... | [View Code](./2026/December/Day%20337%20-%20(1203).py) |
 | `3884` | **3884. First Matching Character From Both Ends** | You are given a string s of length n consisting of lowercase English letters. Return the smallest index i such that s... | [View Code](./2026/December/Day%20338%20-%20(3884).py) |
-| `3561` | **3561. Resulting String After Adjacent Removals** | You are given a string s consisting of lowercase English letters. You must repeatedly perform the following operation... | [View Code](./2026/December/Day%20339%20(3561).py) |
+| `3561` | **3561. Resulting String After Adjacent Removals** | You are given a string s consisting of lowercase English letters. You must repeatedly perform the following operation... | [View Code](./2026/December/Day%20339%20-%20(3561).py) |
+| `2097` | **2097. Valid Arrangement of Pairs** | You are given a 0-indexed 2D integer array pairs where pairs[i] = [starti, endi]. An arrangement of pairs is valid if... | [View Code](./2026/December/Day%20340%20-%20(2097).py) |
 
 </details>
 
@@ -523,4 +524,5 @@ problems independently to evaluate how much I have learnt.
 | [2026/November/Day 332 - (3947).py](redo/2026/November/Day%20332%20-%20%283947%29_redo.py) | `3947` | 🟧 **TODO** |
 | [2026/November/Day 333 - (2076).py](redo/2026/November/Day%20333%20-%20%282076%29_redo.py) | `2076` | 🟧 **TODO** |
 | [2026/December/Day 337 - (1203).py](redo/2026/December/Day%20337%20-%20%281203%29_redo.py) | `1203` | 🟧 **TODO** |
+| [2026/December/Day 340 - (2097).py](redo/2026/December/Day%20340%20-%20%282097%29_redo.py) | `2097` | 🟧 **TODO** |
 <!-- REDO-LINKS-END -->
