@@ -1,6 +1,6 @@
 # 📖 LeetCode Journey
 
-**🚀 Total Problems Solved: 341**
+**🚀 Total Problems Solved: 342**
 
 This repository documents my LeetCode progress across multiple years. Viewing this challenge primarily as a learning exercise,
 I occasionally used AI to assist with difficult problems. At the end of the year, I intend to re-attempt all AI-assisted
@@ -447,7 +447,7 @@ problems independently to evaluate how much I have learnt.
 
 ### December
 <details>
-<summary><b>📂 View December 2026 Progress (7 Problems)</b></summary>
+<summary><b>📂 View December 2026 Progress (8 Problems)</b></summary>
 
 | ID | Problem Title | Description | Solution |
 | :--- | :--- | :--- | :--- |
@@ -458,6 +458,7 @@ problems independently to evaluate how much I have learnt.
 | `3561` | **3561. Resulting String After Adjacent Removals** | You are given a string s consisting of lowercase English letters. You must repeatedly perform the following operation... | [View Code](./2026/December/Day%20339%20-%20(3561).py) |
 | `2097` | **2097. Valid Arrangement of Pairs** | You are given a 0-indexed 2D integer array pairs where pairs[i] = [starti, endi]. An arrangement of pairs is valid if... | [View Code](./2026/December/Day%20340%20-%20(2097).py) |
 | `2086` | **2086. Minimum Number of Food Buckets to Feed the Hamsters** | You are given a 0-indexed string hamsters where hamsters[i] is either: 'H' indicating that there is a hamster at inde... | [View Code](./2026/December/Day%20341%20-%20(2086).py) |
+| `2256` | **2256. Minimum Average Difference** | You are given a 0-indexed integer array nums of length n. The average difference of the index i is the absolute diffe... | [View Code](./2026/December/Day%20342%20-(2256).py) |
 
 </details>
 
