@@ -1,6 +1,6 @@
 # 📖 LeetCode Journey
 
-**🚀 Total Problems Solved: 344**
+**🚀 Total Problems Solved: 345**
 
 This repository documents my LeetCode progress across multiple years. Viewing this challenge primarily as a learning exercise,
 I occasionally used AI to assist with difficult problems. At the end of the year, I intend to re-attempt all AI-assisted
@@ -447,7 +447,7 @@ problems independently to evaluate how much I have learnt.
 
 ### December
 <details>
-<summary><b>📂 View December 2026 Progress (10 Problems)</b></summary>
+<summary><b>📂 View December 2026 Progress (11 Problems)</b></summary>
 
 | ID | Problem Title | Description | Solution |
 | :--- | :--- | :--- | :--- |
@@ -461,6 +461,7 @@ problems independently to evaluate how much I have learnt.
 | `2256` | **2256. Minimum Average Difference** | You are given a 0-indexed integer array nums of length n. The average difference of the index i is the absolute diffe... | [View Code](./2026/December/Day%20342%20-%20(2256).py) |
 | `2301` | **2301. Match Substring After Replacement** | You are given two strings s and sub. You are also given a 2D character array mappings where mappings[i] = [oldi, newi... | [View Code](./2026/December/Day%20343%20-%20(2301).py) |
 | `2295` | **2295. Replace Elements in an Array** | You are given a 0-indexed array nums that consists of n distinct positive integers. Apply m operations to this array,... | [View Code](./2026/December/Day%20344%20-%20(2295).py) |
+| `3983` | **3983. Subsequence After One Replacement** | You are given two strings s and t consisting of lowercase English letters. You may choose at most one index in s and ... | [View Code](./2026/December/Day%20345%20-%20(3983).py) |
 
 </details>
 
