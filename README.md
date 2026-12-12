@@ -1,6 +1,6 @@
 # 📖 LeetCode Journey
 
-**🚀 Total Problems Solved: 345**
+**🚀 Total Problems Solved: 346**
 
 This repository documents my LeetCode progress across multiple years. Viewing this challenge primarily as a learning exercise,
 I occasionally used AI to assist with difficult problems. At the end of the year, I intend to re-attempt all AI-assisted
@@ -447,7 +447,7 @@ problems independently to evaluate how much I have learnt.
 
 ### December
 <details>
-<summary><b>📂 View December 2026 Progress (11 Problems)</b></summary>
+<summary><b>📂 View December 2026 Progress (12 Problems)</b></summary>
 
 | ID | Problem Title | Description | Solution |
 | :--- | :--- | :--- | :--- |
@@ -462,73 +462,8 @@ problems independently to evaluate how much I have learnt.
 | `2301` | **2301. Match Substring After Replacement** | You are given two strings s and sub. You are also given a 2D character array mappings where mappings[i] = [oldi, newi... | [View Code](./2026/December/Day%20343%20-%20(2301).py) |
 | `2295` | **2295. Replace Elements in an Array** | You are given a 0-indexed array nums that consists of n distinct positive integers. Apply m operations to this array,... | [View Code](./2026/December/Day%20344%20-%20(2295).py) |
 | `3983` | **3983. Subsequence After One Replacement** | You are given two strings s and t consisting of lowercase English letters. You may choose at most one index in s and ... | [View Code](./2026/December/Day%20345%20-%20(3983).py) |
+| `3732` | **3732. Maximum Product of Three Elements After One Replacement** | You are given an integer array nums. You must replace exactly one element in the array with any integer value in the ... | [View Code](./2026/December/Day%20346%20-%20(3732).py) |
 
 </details>
 
 ---
-
-## Re-do files
-
-<!-- REDO-LINKS-START -->
-| File Location | Problem Number | Status |
-| :--- | :---: | :---: |
-| [2026/January/Day 14 - (3454).py](redo/2026/January/Day%2014%20-%20%283454%29_redo.py) | `3454` | 🟧 **TODO** |
-| [2026/January/Day 23 - (3510).py](redo/2026/January/Day%2023%20-%20%283510%29_redo.py) | `3510` | 🟧 **TODO** |
-| [2026/January/Day 29 - (2976).py](redo/2026/January/Day%2029%20-%20%282976%29_redo.py) | `2976` | 🟧 **TODO** |
-| [2026/February/Day 42 - (3751).py](redo/2026/February/Day%2042%20-%20%283751%29_redo.py) | `3751` | 🟧 **TODO** |
-| [2026/February/Day 51 - (761).py](redo/2026/February/Day%2051%20-%20%28761%29_redo.py) | `761` | 🟧 **TODO** |
-| [2026/March/Day 68 - (3129).py](redo/2026/March/Day%2068%20-%20%283129%29_redo.py) | `3129` | 🟧 **TODO** |
-| [2026/March/Day 71 - (3600).py](redo/2026/March/Day%2071%20-%20%283600%29_redo.py) | `3600` | 🟧 **TODO** |
-| [2026/March/Day 85 - (3548).py](redo/2026/March/Day%2085%20-%20%283548%29_redo.py) | `3548` | 🟧 **TODO** |
-| [2026/March/Day 87 - (2573).py](redo/2026/March/Day%2087%20-%20%282573%29_redo.py) | `2573` | 🟧 **TODO** |
-| [2026/March/Day 90 -(3474).py](redo/2026/March/Day%2090%20-%283474%29_redo.py) | `3474` | 🟧 **TODO** |
-| [2026/April/Day 111 - (1722).py](redo/2026/April/Day%20111%20-%20%281722%29_redo.py) | `1722` | 🟧 **TODO** |
-| [2026/April/Day 119 - (3225).py](redo/2026/April/Day%20119%20-%20%283225%29_redo.py) | `3225` | 🟧 **TODO** |
-| [2026/April/Day 92 - (3416).py](redo/2026/April/Day%2092%20-%20%283416%29_redo.py) | `3416` | 🟧 **TODO** |
-| [2026/April/Day 93 - (3661).py](redo/2026/April/Day%2093%20-%20%283661%29_redo.py) | `3661` | 🟧 **TODO** |
-| [2026/April/Day 97 - (2069).py](redo/2026/April/Day%2097%20-%20%282069%29_redo.py) | `2069` | 🟧 **TODO** |
-| [2026/April/Day 99 - (3655).py](redo/2026/April/Day%2099%20-%20%283655%29_redo.py) | `3655` | 🟧 **TODO** |
-| [2026/May/Day 121 - (396).py](redo/2026/May/Day%20121%20-%20%28396%29_redo.py) | `396` | 🟧 **TODO** |
-| [2026/May/Day 132 - (1665).py](redo/2026/May/Day%20132%20-%20%281665%29_redo.py) | `1665` | 🟧 **TODO** |
-| [2026/May/Day 148 - (3093).py](redo/2026/May/Day%20148%20-%20%283093%29_redo.py) | `3093` | 🟧 **TODO** |
-| [2026/May/Day 150 - (3161).py](redo/2026/May/Day%20150%20-%20%283161%29_redo.py) | `3161` | 🟧 **TODO** |
-| [2026/June/Day 153 - (3633).py](redo/2026/June/Day%20153%20-%20%283633%29_redo.py) | `3633` | 🟧 **TODO** |
-| [2026/June/Day 154 - (3635).py](redo/2026/June/Day%20154%20-%20%283635%29_redo.py) | `3635` | 🟧 **TODO** |
-| [2026/June/Day 156 - (3751).py](redo/2026/June/Day%20156%20-%20%283751%29_redo.py) | `3751` | 🟧 **TODO** |
-| [2026/June/Day 161 - (3691).py](redo/2026/June/Day%20161%20-%20%283691%29_redo.py) | `3691` | 🟧 **TODO** |
-| [2026/June/Day 163 - (3559).py](redo/2026/June/Day%20163%20-%20%283559%29_redo.py) | `3559` | 🟧 **TODO** |
-| [2026/June/Day 168 - (3614).py](redo/2026/June/Day%20168%20-%20%283614%29_redo.py) | `3614` | 🟧 **TODO** |
-| [2026/June/Day 171 - (1840).py](redo/2026/June/Day%20171%20-%20%281840%29_redo.py) | `1840` | 🟧 **TODO** |
-| [2026/June/Day 174 - (3699).py](redo/2026/June/Day%20174%20-%20%283699%29_redo.py) | `3699` | 🟧 **TODO** |
-| [2026/July/Day 191 - (3534).py](redo/2026/July/Day%20191%20-%20%283534%29_redo.py) | `3534` | 🟧 **TODO** |
-| [2026/July/Day 195 - (3336).py](redo/2026/July/Day%20195%20-%20%283336%29_redo.py) | `3336` | 🟧 **TODO** |
-| [2026/July/Day 198 - (3312).py](redo/2026/July/Day%20198%20-%20%283312%29_redo.py) | `3312` | 🟧 **TODO** |
-| [2026/August/Day 213 - (486).py](redo/2026/August/Day%20213%20-%20%28486%29_redo.py) | `486` | 🟧 **TODO** |
-| [2026/August/Day 219 - (3348).py](redo/2026/August/Day%20219%20-%20%283348%29_redo.py) | `3348` | 🟧 **TODO** |
-| [2026/August/Day 221 - (1140).py](redo/2026/August/Day%20221%20-%20%281140%29_redo.py) | `1140` | 🟧 **TODO** |
-| [2026/August/Day 225 - (2213).py](redo/2026/August/Day%20225%20-%20%282213%29_redo.py) | `2213` | 🟧 **TODO** |
-| [2026/August/Day 229 - (1563).py](redo/2026/August/Day%20229%20-%20%281563%29_redo.py) | `1563` | 🟧 **TODO** |
-| [2026/August/Day 233 - (3116).py](redo/2026/August/Day%20233%20-%20%283116%29_redo.py) | `3116` | 🟧 **TODO** |
-| [2026/September/Day 256 - (835).py](redo/2026/September/Day%20256%20-%20%28835%29_redo.py) | `835` | 🟧 **TODO** |
-| [2026/September/Day 265 - (3525).py](redo/2026/September/Day%20265%20-%20%283525%29_redo.py) | `3525` | 🟧 **TODO** |
-| [2026/September/Day 268 - (1096).py](redo/2026/September/Day%20268%20-%20%281096%29_redo.py) | `1096` | 🟧 **TODO** |
-| [2026/September/Day 270 - (1190).py](redo/2026/September/Day%20270%20-%20%281190%29_redo.py) | `1190` | 🟧 **TODO** |
-| [2026/October/Day 277 - (678).py](redo/2026/October/Day%20277%20-%20%28678%29_redo.py) | `678` | 🟧 **TODO** |
-| [2026/October/Day 280 - (301).py](redo/2026/October/Day%20280%20-%20%28301%29_redo.py) | `301` | 🟧 **TODO** |
-| [2026/October/Day 283 - (2333).py](redo/2026/October/Day%20283%20-%20%282333%29_redo.py) | `2333` | 🟧 **TODO** |
-| [2026/October/Day 285 - (2897).py](redo/2026/October/Day%20285%20-%20%282897%29_redo.py) | `2897` | 🟧 **TODO** |
-| [2026/October/Day 301 - (3882).py](redo/2026/October/Day%20301%20-%20%283882%29_redo.py) | `3882` | 🟧 **TODO** |
-| [2026/October/Day 302 - (3841).py](redo/2026/October/Day%20302%20-%20%283841%29_redo.py) | `3841` | 🟧 **TODO** |
-| [2026/October/Day 303 - (3970).py](redo/2026/October/Day%20303%20-%20%283970%29_redo.py) | `3970` | 🟧 **TODO** |
-| [2026/October/Day 304 - (3665).py](redo/2026/October/Day%20304%20-%20%283665%29_redo.py) | `3665` | 🟧 **TODO** |
-| [2026/November/Day 311 - (1882).py](redo/2026/November/Day%20311%20-%20%281882%29_redo.py) | `1882` | 🟧 **TODO** |
-| [2026/November/Day 313 - (1606).py](redo/2026/November/Day%20313%20-%20%281606%29_redo.py) | `1606` | 🟧 **TODO** |
-| [2026/November/Day 321 - (2911).py](redo/2026/November/Day%20321%20-%20%282911%29_redo.py) | `2911` | 🟧 **TODO** |
-| [2026/November/Day 325 - (3331).py](redo/2026/November/Day%20325%20-%20%283331%29_redo.py) | `3331` | 🟧 **TODO** |
-| [2026/November/Day 329 - (3934).py](redo/2026/November/Day%20329%20-%20%283934%29_redo.py) | `3934` | 🟧 **TODO** |
-| [2026/November/Day 332 - (3947).py](redo/2026/November/Day%20332%20-%20%283947%29_redo.py) | `3947` | 🟧 **TODO** |
-| [2026/November/Day 333 - (2076).py](redo/2026/November/Day%20333%20-%20%282076%29_redo.py) | `2076` | 🟧 **TODO** |
-| [2026/December/Day 337 - (1203).py](redo/2026/December/Day%20337%20-%20%281203%29_redo.py) | `1203` | 🟧 **TODO** |
-| [2026/December/Day 340 - (2097).py](redo/2026/December/Day%20340%20-%20%282097%29_redo.py) | `2097` | 🟧 **TODO** |
-| [2026/December/Day 343 - (2301).py](redo/2026/December/Day%20343%20-%20%282301%29_redo.py) | `2301` | 🟧 **TODO** |
-<!-- REDO-LINKS-END -->
