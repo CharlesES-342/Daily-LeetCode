@@ -1,6 +1,6 @@
 # 📖 LeetCode Journey
 
-**🚀 Total Problems Solved: 348**
+**🚀 Total Problems Solved: 349**
 
 This repository documents my LeetCode progress across multiple years. Viewing this challenge primarily as a learning exercise,
 I occasionally used AI to assist with difficult problems. At the end of the year, I intend to re-attempt all AI-assisted
@@ -447,7 +447,7 @@ problems independently to evaluate how much I have learnt.
 
 ### December
 <details>
-<summary><b>📂 View December 2026 Progress (14 Problems)</b></summary>
+<summary><b>📂 View December 2026 Progress (15 Problems)</b></summary>
 
 | ID | Problem Title | Description | Solution |
 | :--- | :--- | :--- | :--- |
@@ -465,6 +465,7 @@ problems independently to evaluate how much I have learnt.
 | `3732` | **3732. Maximum Product of Three Elements After One Replacement** | You are given an integer array nums. You must replace exactly one element in the array with any integer value in the ... | [View Code](./2026/December/Day%20346%20-%20(3732).py) |
 | `1844` | **1844. Replace All Digits with Characters** | You are given a 0-indexed string s that has lowercase English letters in its even indices and digits in its odd indic... | [View Code](./2026/December/Day%20347%20-%20(1844).py) |
 | `2088` | **2088. Count Fertile Pyramids in a Land** | A farmer has a rectangular grid of land with m rows and n columns that can be divided into unit cells. Each cell is e... | [View Code](./2026/December/Day%20348%20-%20(2088).py) |
+| `1992` | **1992. Find All Groups of Farmland** | You are given a 0-indexed m x n binary matrix land where a 0 represents a hectare of forested land and a 1 represents... | [View Code](./2026/December/Day%20349%20-%20(1992).py) |
 
 </details>
 
