@@ -1,6 +1,6 @@
 # 📖 LeetCode Journey
 
-**🚀 Total Problems Solved: 352**
+**🚀 Total Problems Solved: 353**
 
 This repository documents my LeetCode progress across multiple years. Viewing this challenge primarily as a learning exercise,
 I occasionally used AI to assist with difficult problems. At the end of the year, I intend to re-attempt all AI-assisted
@@ -447,7 +447,7 @@ problems independently to evaluate how much I have learnt.
 
 ### December
 <details>
-<summary><b>📂 View December 2026 Progress (18 Problems)</b></summary>
+<summary><b>📂 View December 2026 Progress (19 Problems)</b></summary>
 
 | ID | Problem Title | Description | Solution |
 | :--- | :--- | :--- | :--- |
@@ -469,6 +469,7 @@ problems independently to evaluate how much I have learnt.
 | `3738` | **3738. Longest Non-Decreasing Subarray After Replacing at Most One Element** | You are given an integer array nums. You are allowed to replace at most one element in the array with any other integ... | [View Code](./2026/December/Day%20350%20-%20(3738).py) |
 | `3872` | **3872. Longest Arithmetic Sequence After Changing At Most One Element** | You are given an integer array nums. A subarray is arithmetic if the difference between consecutive elements in the s... | [View Code](./2026/December/Day%20351%20-%20(3872).py) |
 | `3500` | **3500. Minimum Cost to Divide Array Into Subarrays** | You are given two integer arrays, nums and cost, of the same size, and an integer k. You can divide nums into subarra... | [View Code](./2026/December/Day%20352%20-%20(3500).py) |
+| `1961` | **1961. Check If String Is a Prefix of Array** | Given a string s and an array of strings words, determine whether s is a prefix string of words. A string s is a pref... | [View Code](./2026/December/Day%20353%20-%20(1961).py) |
 
 </details>
 
