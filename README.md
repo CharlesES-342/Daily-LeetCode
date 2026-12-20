@@ -1,6 +1,6 @@
 # 📖 LeetCode Journey
 
-**🚀 Total Problems Solved: 351**
+**🚀 Total Problems Solved: 352**
 
 This repository documents my LeetCode progress across multiple years. Viewing this challenge primarily as a learning exercise,
 I occasionally used AI to assist with difficult problems. At the end of the year, I intend to re-attempt all AI-assisted
@@ -447,7 +447,7 @@ problems independently to evaluate how much I have learnt.
 
 ### December
 <details>
-<summary><b>📂 View December 2026 Progress (17 Problems)</b></summary>
+<summary><b>📂 View December 2026 Progress (18 Problems)</b></summary>
 
 | ID | Problem Title | Description | Solution |
 | :--- | :--- | :--- | :--- |
@@ -468,6 +468,7 @@ problems independently to evaluate how much I have learnt.
 | `1992` | **1992. Find All Groups of Farmland** | You are given a 0-indexed m x n binary matrix land where a 0 represents a hectare of forested land and a 1 represents... | [View Code](./2026/December/Day%20349%20-%20(1992).py) |
 | `3738` | **3738. Longest Non-Decreasing Subarray After Replacing at Most One Element** | You are given an integer array nums. You are allowed to replace at most one element in the array with any other integ... | [View Code](./2026/December/Day%20350%20-%20(3738).py) |
 | `3872` | **3872. Longest Arithmetic Sequence After Changing At Most One Element** | You are given an integer array nums. A subarray is arithmetic if the difference between consecutive elements in the s... | [View Code](./2026/December/Day%20351%20-%20(3872).py) |
+| `3500` | **3500. Minimum Cost to Divide Array Into Subarrays** | You are given two integer arrays, nums and cost, of the same size, and an integer k. You can divide nums into subarra... | [View Code](./2026/December/Day%20352%20-%20(3500).py) |
 
 </details>
 
@@ -537,4 +538,5 @@ problems independently to evaluate how much I have learnt.
 | [2026/December/Day 337 - (1203).py](redo/2026/December/Day%20337%20-%20%281203%29_redo.py) | `1203` | 🟧 **TODO** |
 | [2026/December/Day 340 - (2097).py](redo/2026/December/Day%20340%20-%20%282097%29_redo.py) | `2097` | 🟧 **TODO** |
 | [2026/December/Day 343 - (2301).py](redo/2026/December/Day%20343%20-%20%282301%29_redo.py) | `2301` | 🟧 **TODO** |
+| [2026/December/Day 352 - (3500).py](redo/2026/December/Day%20352%20-%20%283500%29_redo.py) | `3500` | 🟧 **TODO** |
 <!-- REDO-LINKS-END -->
