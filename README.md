@@ -1,6 +1,6 @@
 # 📖 LeetCode Journey
 
-**🚀 Total Problems Solved: 354**
+**🚀 Total Problems Solved: 356**
 
 This repository documents my LeetCode progress across multiple years. Viewing this challenge primarily as a learning exercise,
 I occasionally used AI to assist with difficult problems. At the end of the year, I intend to re-attempt all AI-assisted
@@ -447,7 +447,7 @@ problems independently to evaluate how much I have learnt.
 
 ### December
 <details>
-<summary><b>📂 View December 2026 Progress (20 Problems)</b></summary>
+<summary><b>📂 View December 2026 Progress (22 Problems)</b></summary>
 
 | ID | Problem Title | Description | Solution |
 | :--- | :--- | :--- | :--- |
@@ -471,6 +471,8 @@ problems independently to evaluate how much I have learnt.
 | `3500` | **3500. Minimum Cost to Divide Array Into Subarrays** | You are given two integer arrays, nums and cost, of the same size, and an integer k. You can divide nums into subarra... | [View Code](./2026/December/Day%20352%20-%20(3500).py) |
 | `1961` | **1961. Check If String Is a Prefix of Array** | Given a string s and an array of strings words, determine whether s is a prefix string of words. A string s is a pref... | [View Code](./2026/December/Day%20353%20-%20(1961).py) |
 | `2104` | **2104. Sum of Subarray Ranges** | You are given an integer array nums. The range of a subarray of nums is the difference between the largest and smalle... | [View Code](./2026/December/Day%20354%20-%20(2104).py) |
+| `2060` | **2060. Check if an Original String Exists Given Two Encoded Strings** | An original string, consisting of lowercase English letters, can be encoded by the following steps: Arbitrarily split... | [View Code](./2026/December/Day%20355%20-%20(2060).py) |
+| `3545` | **3545. Minimum Deletions for At Most K Distinct Characters** | You are given a string s consisting of lowercase English letters, and an integer k. Your task is to delete some (poss... | [View Code](./2026/December/Day%20356%20-%20(3545).py) |
 
 </details>
 
@@ -541,4 +543,5 @@ problems independently to evaluate how much I have learnt.
 | [2026/December/Day 340 - (2097).py](redo/2026/December/Day%20340%20-%20%282097%29_redo.py) | `2097` | 🟧 **TODO** |
 | [2026/December/Day 343 - (2301).py](redo/2026/December/Day%20343%20-%20%282301%29_redo.py) | `2301` | 🟧 **TODO** |
 | [2026/December/Day 352 - (3500).py](redo/2026/December/Day%20352%20-%20%283500%29_redo.py) | `3500` | 🟧 **TODO** |
+| [2026/December/Day 355 - (2060).py](redo/2026/December/Day%20355%20-%20%282060%29_redo.py) | `2060` | 🟧 **TODO** |
 <!-- REDO-LINKS-END -->
