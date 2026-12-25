@@ -1,6 +1,6 @@
 # 📖 LeetCode Journey
 
-**🚀 Total Problems Solved: 357**
+**🚀 Total Problems Solved: 358**
 
 This repository documents my LeetCode progress across multiple years. Viewing this challenge primarily as a learning exercise,
 I occasionally used AI to assist with difficult problems. At the end of the year, I intend to re-attempt all AI-assisted
@@ -447,7 +447,7 @@ problems independently to evaluate how much I have learnt.
 
 ### December
 <details>
-<summary><b>📂 View December 2026 Progress (23 Problems)</b></summary>
+<summary><b>📂 View December 2026 Progress (24 Problems)</b></summary>
 
 | ID | Problem Title | Description | Solution |
 | :--- | :--- | :--- | :--- |
@@ -474,6 +474,7 @@ problems independently to evaluate how much I have learnt.
 | `2060` | **2060. Check if an Original String Exists Given Two Encoded Strings** | An original string, consisting of lowercase English letters, can be encoded by the following steps: Arbitrarily split... | [View Code](./2026/December/Day%20355%20-%20(2060).py) |
 | `3545` | **3545. Minimum Deletions for At Most K Distinct Characters** | You are given a string s consisting of lowercase English letters, and an integer k. Your task is to delete some (poss... | [View Code](./2026/December/Day%20356%20-%20(3545).py) |
 | `2262` | **2262. Total Appeal of A String** | The appeal of a string is the number of distinct characters found in the string. For example, the appeal of "abbca" i... | [View Code](./2026/December/Day%20357%20-%20(2262).py) |
+| `319` | **319. Bulb Switcher** | There are n bulbs that are initially off. You first turn on all the bulbs, then you turn off every second bulb. On th... | [View Code](./2026/December/Day%20358%20-%20(319).py) |
 
 </details>
 
