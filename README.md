@@ -1,6 +1,6 @@
 # 📖 LeetCode Journey
 
-**🚀 Total Problems Solved: 360**
+**🚀 Total Problems Solved: 361**
 
 This repository documents my LeetCode progress across multiple years. Viewing this challenge primarily as a learning exercise,
 I occasionally used AI to assist with difficult problems. At the end of the year, I intend to re-attempt all AI-assisted
@@ -447,7 +447,7 @@ problems independently to evaluate how much I have learnt.
 
 ### December
 <details>
-<summary><b>📂 View December 2026 Progress (26 Problems)</b></summary>
+<summary><b>📂 View December 2026 Progress (27 Problems)</b></summary>
 
 | ID | Problem Title | Description | Solution |
 | :--- | :--- | :--- | :--- |
@@ -477,6 +477,7 @@ problems independently to evaluate how much I have learnt.
 | `319` | **319. Bulb Switcher** | There are n bulbs that are initially off. You first turn on all the bulbs, then you turn off every second bulb. On th... | [View Code](./2026/December/Day%20358%20-%20(319).py) |
 | `672` | **672. Bulb Switcher II** | Christmas Day coding challenge There is a room with n bulbs labeled from 1 to n that all are turned on initially, and... | [View Code](./2026/December/Day%20359%20-%20(672).py) |
 | `3842` | **3842. Toggle Light Bulbs** | You are given an array bulbs of integers between 1 and 100. There are 100 light bulbs numbered from 1 to 100. All of ... | [View Code](./2026/December/Day%20360%20-%20(3842).py) |
+| `3894` | **3894. Traffic Signal Color** | You are given an integer timer representing the remaining time (in seconds) on a traffic signal. The signal follows t... | [View Code](./2026/December/Day%20361%20-%20(3894).py) |
 
 </details>
 
