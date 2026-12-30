@@ -1,6 +1,6 @@
 # 📖 LeetCode Journey
 
-**🚀 Total Problems Solved: 361**
+**🚀 Total Problems Solved: 362**
 
 This repository documents my LeetCode progress across multiple years. Viewing this challenge primarily as a learning exercise,
 I occasionally used AI to assist with difficult problems. At the end of the year, I intend to re-attempt all AI-assisted
@@ -447,7 +447,7 @@ problems independently to evaluate how much I have learnt.
 
 ### December
 <details>
-<summary><b>📂 View December 2026 Progress (27 Problems)</b></summary>
+<summary><b>📂 View December 2026 Progress (28 Problems)</b></summary>
 
 | ID | Problem Title | Description | Solution |
 | :--- | :--- | :--- | :--- |
@@ -478,6 +478,7 @@ problems independently to evaluate how much I have learnt.
 | `672` | **672. Bulb Switcher II** | Christmas Day coding challenge There is a room with n bulbs labeled from 1 to n that all are turned on initially, and... | [View Code](./2026/December/Day%20359%20-%20(672).py) |
 | `3842` | **3842. Toggle Light Bulbs** | You are given an array bulbs of integers between 1 and 100. There are 100 light bulbs numbered from 1 to 100. All of ... | [View Code](./2026/December/Day%20360%20-%20(3842).py) |
 | `3894` | **3894. Traffic Signal Color** | You are given an integer timer representing the remaining time (in seconds) on a traffic signal. The signal follows t... | [View Code](./2026/December/Day%20361%20-%20(3894).py) |
+| `3964` | **3964. Minimum Lights to Illuminate a Road** | You are given an integer array lights of length n, representing positions 0 through n - 1 on a road. For each positio... | [View Code](./2026/December/Day%20362%20-%20(3964).py) |
 
 </details>
 
@@ -550,4 +551,5 @@ problems independently to evaluate how much I have learnt.
 | [2026/December/Day 352 - (3500).py](redo/2026/December/Day%20352%20-%20%283500%29_redo.py) | `3500` | 🟧 **TODO** |
 | [2026/December/Day 355 - (2060).py](redo/2026/December/Day%20355%20-%20%282060%29_redo.py) | `2060` | 🟧 **TODO** |
 | [2026/December/Day 357 - (2262).py](redo/2026/December/Day%20357%20-%20%282262%29_redo.py) | `2262` | 🟧 **TODO** |
+| [2026/December/Day 362 - (3964).py](redo/2026/December/Day%20362%20-%20%283964%29_redo.py) | `3964` | 🟧 **TODO** |
 <!-- REDO-LINKS-END -->
