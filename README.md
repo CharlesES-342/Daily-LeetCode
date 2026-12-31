@@ -1,6 +1,6 @@
 # 📖 LeetCode Journey
 
-**🚀 Total Problems Solved: 362**
+**🚀 Total Problems Solved: 364**
 
 This repository documents my LeetCode progress across multiple years. Viewing this challenge primarily as a learning exercise,
 I occasionally used AI to assist with difficult problems. At the end of the year, I intend to re-attempt all AI-assisted
@@ -447,7 +447,7 @@ problems independently to evaluate how much I have learnt.
 
 ### December
 <details>
-<summary><b>📂 View December 2026 Progress (28 Problems)</b></summary>
+<summary><b>📂 View December 2026 Progress (30 Problems)</b></summary>
 
 | ID | Problem Title | Description | Solution |
 | :--- | :--- | :--- | :--- |
@@ -479,6 +479,8 @@ problems independently to evaluate how much I have learnt.
 | `3842` | **3842. Toggle Light Bulbs** | You are given an array bulbs of integers between 1 and 100. There are 100 light bulbs numbered from 1 to 100. All of ... | [View Code](./2026/December/Day%20360%20-%20(3842).py) |
 | `3894` | **3894. Traffic Signal Color** | You are given an integer timer representing the remaining time (in seconds) on a traffic signal. The signal follows t... | [View Code](./2026/December/Day%20361%20-%20(3894).py) |
 | `3964` | **3964. Minimum Lights to Illuminate a Road** | You are given an integer array lights of length n, representing positions 0 through n - 1 on a road. For each positio... | [View Code](./2026/December/Day%20362%20-%20(3964).py) |
+| `3530` | **3530. Maximum Profit from Valid Topological Order in DAG** | You are given a Directed Acyclic Graph (DAG) with n nodes labeled from 0 to n - 1, represented by a 2D array edges, w... | [View Code](./2026/December/Day%20363%20-%20(3530).py) |
+| `2053` | **2053. Kth Distinct String in an Array** | A distinct string is a string that is present only once in an array. Given an array of strings arr, and an integer k,... | [View Code](./2026/December/Day%20364%20-%20(2053).py) |
 
 </details>
 
@@ -552,4 +554,5 @@ problems independently to evaluate how much I have learnt.
 | [2026/December/Day 355 - (2060).py](redo/2026/December/Day%20355%20-%20%282060%29_redo.py) | `2060` | 🟧 **TODO** |
 | [2026/December/Day 357 - (2262).py](redo/2026/December/Day%20357%20-%20%282262%29_redo.py) | `2262` | 🟧 **TODO** |
 | [2026/December/Day 362 - (3964).py](redo/2026/December/Day%20362%20-%20%283964%29_redo.py) | `3964` | 🟧 **TODO** |
+| [2026/December/Day 363 - (3530).py](redo/2026/December/Day%20363%20-%20%283530%29_redo.py) | `3530` | 🟧 **TODO** |
 <!-- REDO-LINKS-END -->
