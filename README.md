@@ -1,6 +1,6 @@
 # 📖 LeetCode Journey
 
-**🚀 Total Problems Solved: 364**
+**🚀 Total Problems Solved: 365**
 
 This repository documents my LeetCode progress across multiple years. Viewing this challenge primarily as a learning exercise,
 I occasionally used AI to assist with difficult problems. At the end of the year, I intend to re-attempt all AI-assisted
@@ -447,7 +447,7 @@ problems independently to evaluate how much I have learnt.
 
 ### December
 <details>
-<summary><b>📂 View December 2026 Progress (30 Problems)</b></summary>
+<summary><b>📂 View December 2026 Progress (31 Problems)</b></summary>
 
 | ID | Problem Title | Description | Solution |
 | :--- | :--- | :--- | :--- |
@@ -481,6 +481,7 @@ problems independently to evaluate how much I have learnt.
 | `3964` | **3964. Minimum Lights to Illuminate a Road** | You are given an integer array lights of length n, representing positions 0 through n - 1 on a road. For each positio... | [View Code](./2026/December/Day%20362%20-%20(3964).py) |
 | `3530` | **3530. Maximum Profit from Valid Topological Order in DAG** | You are given a Directed Acyclic Graph (DAG) with n nodes labeled from 0 to n - 1, represented by a 2D array edges, w... | [View Code](./2026/December/Day%20363%20-%20(3530).py) |
 | `2053` | **2053. Kth Distinct String in an Array** | A distinct string is a string that is present only once in an array. Given an array of strings arr, and an integer k,... | [View Code](./2026/December/Day%20364%20-%20(2053).py) |
+| `1791` | **1791. Find Center of Star Graph** | There is an undirected star graph consisting of n nodes labeled from 1 to n. A star graph is a graph where there is o... | [View Code](./2026/December/Day%20365%20-%20(1791).py) |
 
 </details>
 
